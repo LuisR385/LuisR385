@@ -141,7 +141,7 @@ raylibおよび関連プロジェクトに対して、不具合調査、メモ�
 
 ### Graphics
 
-- DirectX 11
+- DirectX 11(主にDxLibの内蔵されたもの)
 - OpenGL fundamentals
 - Real-time rendering
 - Render targets
