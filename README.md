@@ -1,17 +1,17 @@
+
 <div align="center">
 
 # LuisR385
 
-### Game Programmer / Engine & Tools Developer
+**Game Programmer / Library & Tools Developer**
 
-<img
-  src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=C%2B%2B+%2F+C+Systems+Programming;Game+Engine+%26+Developer+Tools;Real-time+Rendering+and+Graphics;Open-source+Software+Development"
-/>
+C / C++ · Graphics · Middleware · Open Source
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cmake,git,github,visualstudio,neovim&theme=dark" />
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-LuisR385-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisR385)
-[![Profile Views](https://komarev.com/ghpvc/?username=LuisR385&style=for-the-badge&color=0078D6)](https://github.com/LuisR385)
+**Building libraries and tools for game development.**
 
 </div>
 
@@ -19,146 +19,128 @@
 
 ## About Me
 
-ゲームプログラミングとゲームエンジン開発を学んでいる学生です。
+ゲームプログラミングを学びながら、C / C++ を中心に
+ゲーム開発向けライブラリや開発支援ツールを制作しています！
 
-主に **C++ / C** を使用し、リアルタイムレンダリング、ゲーム向け基盤システム、  
-グラフィックスライブラリの統合、開発ツールなどを制作しています。
+特に、リアルタイムレンダリング、グラフィックスAPI、
+ミドルウェアの統合、低レベルプログラミングに関心があります！
 
-完成した機能を作るだけでなく、次の点を重視しています。
+既存ライブラリの内部実装を調査し、
+不具合の修正やAPIの改善など、OSSへのコントリビューションにも取り組んでいます！
 
-- 所有権とライフタイムが明確なAPI設計
-- デバッグ・テスト・保守を考慮したアーキテクチャ
-- メモリ、描画負荷、毎フレーム処理を意識した実装
-- ドキュメント、サンプル、CIを含む再利用可能なライブラリ設計
+使いやすいAPIと信頼性の高い内部実装を両立させることを目指しています！
 
-```cpp
-namespace LuisR385
-{
-    constexpr auto Focus =
-        "Game Engines / Rendering / Developer Tools / Open Source";
-}
-```
+## Selected Projects
 
----
+### NOTE : including
 
-## Featured Open-Source Projects
+### Game Development Libraries
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [rtextJP](https://github.com/LuisR385/rtextJP) | 日本語テキスト処理・レイアウトライブラリ | C99 / raylib |
+| [DxLImGui](https://github.com/LuisR385/DxLImGui) | DxLibとDear ImGuiの統合ライブラリ | C++17 / DirectX 11 |
+| [raylib-effekseer](https://github.com/LuisR385/raylib-effekseer) | Effekseerのエフェクト再生をraylibに統合 | C++17 / OpenGL |
+| [raylib-jolt](https://github.com/LuisR385/raylib-jolt) | raylibとJolt Physicsの統合プロジェクト | C++17 / Jolt Physics |
+| [GA](https://github.com/LuisR385/GA) | ゲーム向けオーディオライブラリ開発プロジェクト | C / Audio |
 
-### [RTextJP](https://github.com/LuisR385/rtextJP)
+### Developer Tools
 
-**Japanese-friendly text utilities for raylib**
+| Project | Description |
+| :--- | :--- |
+| [msvc-tools.nvim](https://github.com/LuisR385/msvc-tools.nvim) | Neovim向けMSVC開発支援ツール |
+| [How-To-Github-OIC](https://github.com/LuisR385/How-To-Github-OIC) | Git / GitHubに関する学習資料 |
 
-raylibで日本語を扱いやすくするための、  
-**C99 single-headerライブラリ**です。
-
-- UTF-8デコード・検証・文字位置変換
-- 日本語と英語のテキスト折り返し
-- 行頭・行末の簡易禁則処理
-- 横書き・縦書きレイアウト
-- JIS X 0208文字セットプリセット
-- 固定長バッファによるUTF-8入力
-- ASan / UBSanを使用したテスト
-- C++互換ヘッダ
-
-**Tech:** `C99` `raylib` `CMake` `UTF-8`
-
-</td>
-<td width="50%" valign="top">
-
-### [DxLImGui](https://github.com/LuisR385/DxLImGui)
-
-**Dear ImGui integration for DxLib and DirectX 11**
-
-DxLibの描画環境とDear ImGuiのWin32 / DirectX 11  
-バックエンドを接続する **C++17ライブラリ**です。
-
-- DxLibのD3D11デバイスをImGuiへ統合
-- Keyboard / Mouse / Controller入力統合
-- RAIIによる画像・描画先管理
-- DxLib RenderTargetのImGui表示
-- Shader Resource Viewの再利用
-- Docking / Multi-Viewport対応
-- リリースパッケージ生成ツール
-- 回帰・安全性テスト
-
-**Tech:** `C++17` `DirectX 11` `DxLib` `Dear ImGui`
-
-</td>
-</tr>
-</table>
+### Project Showcase
 
 <div align="center">
 
-[![RTextJP](https://github-readme-stats.vercel.app/api/pin/?username=LuisR385&repo=rtextJP&theme=github_dark&hide_border=true)](https://github.com/LuisR385/rtextJP)
-[![DxLImGui](https://github-readme-stats.vercel.app/api/pin/?username=LuisR385&repo=DxLImGui&theme=github_dark&hide_border=true)](https://github.com/LuisR385/DxLImGui)
+<a href="https://github.com/LuisR385/raylib-effekseer">
+  <img src="https://raw.githubusercontent.com/LuisR385/raylib-effekseer/HEAD/docs/raylib-effekseer-demo.gif" width="80%" alt="raylib-effekseer demo" />
+</a>
+
+**raylib-effekseer — Real-time Visual Effects**
 
 </div>
 
 ---
 
-## Open-Source Contributions
+## Open Source Contributions
 
-raylibおよび関連プロジェクトに対して、不具合調査、メモリ管理、  
-レンダリングAPIの入力検証、ローカライズなどの改善提案を行っています。
+OSSプロジェクトの内部実装を調査し、
+メモリ管理、入力検証、不具合修正、ドキュメントの改善に取り組んでいます！
 
-### raylib
+### [raylib](https://github.com/raysan5/raylib)
 
-- [`UnloadModel()`のスキニングモデル関連メモリリーク修正](https://github.com/raysan5/raylib/pull/5907)
-- [`DrawCapsule()`の不正なrings値に対する入力検証](https://github.com/raysan5/raylib/pull/5909)
-- [WAV読み込み・解放処理に関するメモリリーク修正](https://github.com/raysan5/raylib/pull/5963)
-- [クリップボード画像取得処理のメモリリーク修正](https://github.com/raysan5/raylib/pull/5968)
+| Pull Request | Area |
+| :--- | :--- |
+| [#5907 — Fix memory leak in UnloadModel()](https://github.com/raysan5/raylib/pull/5907) | Memory Management |
+| [#5909 — Fix capsule rings validation](https://github.com/raysan5/raylib/pull/5909) | Rendering / Validation |
+| [#5963 — Fix WAV loading memory leak](https://github.com/raysan5/raylib/pull/5963) | Audio / Memory |
+| [#5968 — Fix clipboard image memory leak](https://github.com/raysan5/raylib/pull/5968) | Platform / Memory |
 
-### raylib.com
+### [raylib.com](https://github.com/raysan5/raylib.com)
 
-- [raylib cheatsheetの日本語翻訳](https://github.com/raysan5/raylib.com/pull/122)
-- [英語版Audioモジュールの欠落パス修正](https://github.com/raysan5/raylib.com/pull/125)
+- [#122 — Add Japanese cheatsheet translation](https://github.com/raysan5/raylib.com/pull/122)
+- [#125 — Fix missing English audio module](https://github.com/raysan5/raylib.com/pull/125)
 
-> I enjoy investigating issues close to the engine layer:  
-> memory ownership, rendering behavior, input validation, and platform integration.
+[View all contributions →](https://github.com/pulls?q=is%3Apr+author%3ALuisR385+-user%3ALuisR385)
 
 ---
 
-## Technical Areas
+## Technical Interests
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td width="50%" valign="top">
 
-### Engine
+### Graphics & Rendering
 
-- Game loop architecture
-- ECS / component design
-- Resource management
-- Asset pipelines
-- Debug tooling
-- Data-oriented design
-
-</td>
-<td valign="top" width="33%">
-
-### Graphics
-
-- DirectX 11(主にDxLibの内蔵されたもの)
-- OpenGL fundamentals
 - Real-time rendering
-- Render targets
-- Texture resource views
-- UI renderer integration
+- Vulkan
+- OpenGL
+- DirectX 11
+- Shader programming
+- Skeletal animation
+- GPU skinning
 
 </td>
-<td valign="top" width="33%">
+<td width="50%" valign="top">
 
-### Systems
+### Library Development
 
-- Modern C++
-- C99 libraries
-- RAII and ownership
-- Memory diagnostics
-- API design
-- Cross-platform CMake
+- C / Modern C++
+- C API design
+- Memory management
+- RAII & resource ownership
+- Single-header libraries
+- Middleware integration
+- API usability
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Developer Tools
+
+- Dear ImGui
+- Debug visualization
+- Asset inspection
+- Development workflow
+- Neovim / MSVC
+
+</td>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- CMake
+- Git / GitHub
+- GitHub Actions
+- Automated testing
+- ASan / UBSan
+- Technical documentation
 
 </td>
 </tr>
@@ -166,59 +148,24 @@ raylibおよび関連プロジェクトに対して、不具合調査、メモ�
 
 ---
 
-## Languages & Tools
+## Currently Exploring
 
-<div align="center">
-
-### Core
-
-<img src="https://skillicons.dev/icons?i=cpp,c,cmake,visualstudio,vscode,git,github&theme=dark" />
-
-### Graphics & Game Development
-
-<img src="https://img.shields.io/badge/DirectX_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white">
-<img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white">
-<img src="https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white">
-<img src="https://img.shields.io/badge/Dear_ImGui-1F1F1F?style=for-the-badge">
-<img src="https://img.shields.io/badge/DxLib-00599C?style=for-the-badge">
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white">
-
-### Engineering
-
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
-<img src="https://img.shields.io/badge/clangd-262D3A?style=for-the-badge&logo=llvm&logoColor=white">
-<img src="https://img.shields.io/badge/AddressSanitizer-5A45FF?style=for-the-badge">
-<img src="https://img.shields.io/badge/UBSan-5A45FF?style=for-the-badge">
-
-</div>
+- Vulkan-based rendering and graphics abstractions
+- Real-time character animation
+- Game audio library development
+- C / C++ memory layout and performance
+- Library architecture and API design
 
 ---
 
-## Current Development Goals
+## Development Philosophy
 
-現在は、小規模ながら完成度の高いゲームエンジンを目標に、  
-次のシステムを段階的に構築しています。
+> Simple APIs. Reliable implementations.
 
-```text
-Engine
-├── Application & Game Loop
-├── Rendering Abstraction
-├── Entity / Component System
-├── Input System
-├── Asset Management
-├── Scene Management
-├── Debug UI
-└── Developer Tools
-```
-
-特に、機能数を増やすことよりも、
-
-- 各サブシステムの責務を明確にする
-- デバッグ可能な状態を維持する
-- 小さなゲームを最後まで完成させられる構成にする
-- 将来的な2D / 3D拡張を妨げない設計にする
-
-ことを優先しています。
+- 利用者が理解しやすいAPIを設計する。
+- リソースの所有権とライフタイムを明確にする。
+- 実装だけでなく、テストやドキュメントも重視する。
+- 既存技術の内部構造を理解し、開発に応用する。
 
 ---
 
@@ -226,42 +173,19 @@ Engine
 
 <div align="center">
 
-<img height="170"
-  src="https://github-readme-stats.vercel.app/api?username=LuisR385&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
-/>
-<img height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisR385&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-/>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuisR385&theme=github_dark" />
 
-<br>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuisR385&theme=github_dark"
-/>
-
-<br>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=LuisR385&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LuisR385&theme=github_dark" />
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LuisR385&theme=github_dark" />
 
 </div>
 
 ---
 
-## Engineering Values
-
-```text
-Correctness before cleverness.
-Ownership before abstraction.
-Measurement before optimization.
-A small finished system is more valuable than a large unfinished one.
-```
-
----
-
 <div align="center">
 
-### Building reliable systems behind interactive experiences.
+**Learn. Build. Improve. Contribute.**
 
-<sub>C++ · Game Engines · Rendering · Tools · Open Source</sub>
+<sub>C / C++ · Graphics · Libraries · Developer Tools · Open Source</sub>
 
 </div>
