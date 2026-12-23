@@ -32,7 +32,7 @@ C / C++ · Graphics · Middleware · Open Source
 
 ## Selected Projects
 
-### NOTE : including
+### NOTE : including WIP project
 
 ### Game Development Libraries
 
