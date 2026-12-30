@@ -67,24 +67,82 @@ C / C++ · Graphics · Middleware · Open Source
 
 ## Open Source Contributions
 
-OSSプロジェクトの内部実装を調査し、
-メモリ管理、入力検証、不具合修正、ドキュメントの改善に取り組んでいます！
+raylib のメモリリーク修正や描画関数の引数チェックに取り組んでいます。
+公式チートシートの日本語訳を作成し、バージョンアップに合わせて更新しています。
 
 ### [raylib](https://github.com/raysan5/raylib)
 
-| Pull Request | Area |
-| :--- | :--- |
-| [#5907 — Fix memory leak in UnloadModel()](https://github.com/raysan5/raylib/pull/5907) | Memory Management |
-| [#5909 — Fix capsule rings validation](https://github.com/raysan5/raylib/pull/5909) | Rendering / Validation |
-| [#5963 — Fix WAV loading memory leak](https://github.com/raysan5/raylib/pull/5963) | Audio / Memory |
-| [#5968 — Fix clipboard image memory leak](https://github.com/raysan5/raylib/pull/5968) | Platform / Memory |
+| PR | Description | Status |
+| :--- | :--- | :--- |
+| [#6507](https://github.com/raysan5/raylib/pull/6507) | Add a camera frustum culling example | Open |
+| [#5968](https://github.com/raysan5/raylib/pull/5968) | Fix a clipboard image memory leak | Merged |
+| [#5963](https://github.com/raysan5/raylib/pull/5963) | Fix a memory leak when loading WAV files | Merged |
+| [#5909](https://github.com/raysan5/raylib/pull/5909) | Validate ring counts in DrawCapsule and DrawCapsuleWires | Merged |
+| [#5907](https://github.com/raysan5/raylib/pull/5907) | Fix a memory leak in UnloadModel() | Merged |
 
 ### [raylib.com](https://github.com/raysan5/raylib.com)
 
-- [#122 — Add Japanese cheatsheet translation](https://github.com/raysan5/raylib.com/pull/122)
-- [#125 — Fix missing English audio module](https://github.com/raysan5/raylib.com/pull/125)
+| PR | Description | Status |
+| :--- | :--- | :--- |
+| [#135](https://github.com/raysan5/raylib.com/pull/135) | Link to the Russian cheatsheet from the Japanese version | Merged |
+| [#131](https://github.com/raysan5/raylib.com/pull/131) | Update the Japanese cheatsheet for raylib 6.2 | Merged |
+| [#128](https://github.com/raysan5/raylib.com/pull/128) | Propose Japanese translation updates and a Russian language link | Closed (unmerged) |
+| [#125](https://github.com/raysan5/raylib.com/pull/125) | Restore the missing English audio module | Merged |
+| [#122](https://github.com/raysan5/raylib.com/pull/122) | Add the Japanese cheatsheet translation | Merged |
 
-[View all contributions →](https://github.com/pulls?q=is%3Apr+author%3ALuisR385+-user%3ALuisR385)
+[外部リポジトリへの公開PRを見る →](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ALuisR385+-user%3ALuisR385)
+
+### Pull Requests in My Projects
+
+<details>
+<summary>自作ライブラリの開発履歴を見る（rtextJP / DxLImGui / raylib-effekseer）</summary>
+
+#### [rtextJP](https://github.com/LuisR385/rtextJP)
+
+| PR | 変更内容 |
+| :--- | :--- |
+| [#11](https://github.com/LuisR385/rtextJP/pull/11) | ヘッダーの更新 |
+| [#10](https://github.com/LuisR385/rtextJP/pull/10) | バージョンを 0.2.0 に更新 |
+| [#9](https://github.com/LuisR385/rtextJP/pull/9) | 回転描画サンプルでフォントにバイリニアフィルタを適用 |
+| [#8](https://github.com/LuisR385/rtextJP/pull/8) | 描画先の矩形の計算を見直し |
+| [#7](https://github.com/LuisR385/rtextJP/pull/7) | テキストの回転描画サンプルを追加 |
+| [#6](https://github.com/LuisR385/rtextJP/pull/6) | DrawEx API を追加 |
+| [#5](https://github.com/LuisR385/rtextJP/pull/5) | Draw Range Ex API を追加 |
+| [#4](https://github.com/LuisR385/rtextJP/pull/4) | README と CI を更新 |
+| [#3](https://github.com/LuisR385/rtextJP/pull/3) | ビルド設定を改善 |
+| [#2](https://github.com/LuisR385/rtextJP/pull/2) | ローカル用の .clangd 設定を削除 |
+| [#1](https://github.com/LuisR385/rtextJP/pull/1) | CODEOWNERS を追加 |
+
+#### [DxLImGui](https://github.com/LuisR385/DxLImGui)
+
+| PR | 変更内容 |
+| :--- | :--- |
+| [#15](https://github.com/LuisR385/DxLImGui/pull/15) | StylePreset の型宣言を整理 |
+| [#14](https://github.com/LuisR385/DxLImGui/pull/14) | シングルヘッダー版のビルド設定を追加 |
+| [#13](https://github.com/LuisR385/DxLImGui/pull/13) | レンダーターゲット作成 API を公開 |
+| [#12](https://github.com/LuisR385/DxLImGui/pull/12) | LoadImageFromFile API の TODO を追加 |
+| [#11](https://github.com/LuisR385/DxLImGui/pull/11) | 入力処理を分離 |
+| [#10](https://github.com/LuisR385/DxLImGui/pull/10) | UpdateKeyMappingsDxLImGui を BeginFrame に組み込み |
+| [#9](https://github.com/LuisR385/DxLImGui/pull/9) | コントローラーのスティック入力処理を変更 |
+| [#8](https://github.com/LuisR385/DxLImGui/pull/8) | コントローラー入力を追加 |
+| [#7](https://github.com/LuisR385/DxLImGui/pull/7) | 入力処理を追加 |
+| [#6](https://github.com/LuisR385/DxLImGui/pull/6) | Zed 向けの入力補完を追加 |
+| [#5](https://github.com/LuisR385/DxLImGui/pull/5) | スクリプトの使い方を文書化 |
+| [#4](https://github.com/LuisR385/DxLImGui/pull/4) | dist を削除して追跡対象から除外 |
+| [#3](https://github.com/LuisR385/DxLImGui/pull/3) | Issue などのテンプレートを追加 |
+| [#2](https://github.com/LuisR385/DxLImGui/pull/2) | CODEOWNERS を設定 |
+| [#1](https://github.com/LuisR385/DxLImGui/pull/1) | リリース用のバッチと Python スクリプトを追加 |
+
+#### [raylib-effekseer](https://github.com/LuisR385/raylib-effekseer)
+
+| PR | 変更内容 |
+| :--- | :--- |
+| [#2](https://github.com/LuisR385/raylib-effekseer/pull/2) | トレース用 API を追加 |
+| [#1](https://github.com/LuisR385/raylib-effekseer/pull/1) | エフェクトアセット用クラスと EffectHandle 構造体を追加 |
+
+[すべての公開PRを見る →](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ALuisR385)
+
+</details>
 
 ---
 
